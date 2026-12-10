@@ -1,0 +1,305 @@
+﻿task_id,task_name_en,category,subgroup,planner,controller,status,mean,sample_sd,n_scored,hard_failures
+E1,Excited celebration,E,,gpt,TWIST,complete,74.90195466,1.130906418,5,0
+E1,Excited celebration,E,,gpt,ProtoMotions,complete,58.51980248,2.316646063,5,0
+E1,Excited celebration,E,,gpt,SONIC,complete,75.00494378,1.113157377,5,0
+E1,Excited celebration,E,,gpt,GR00T-WBC,complete,73.27844813,1.348699427,5,0
+E1,Excited celebration,E,,claude,TWIST,complete,71.90437355,1.742032876,5,0
+E1,Excited celebration,E,,claude,ProtoMotions,complete,62.10524262,6.366761952,5,0
+E1,Excited celebration,E,,claude,SONIC,complete,70.37536781,1.917628334,5,0
+E1,Excited celebration,E,,claude,GR00T-WBC,complete,72.09852217,2.778011352,5,0
+E2,Disappointment,E,,gpt,TWIST,complete,55.30646467,3.880658244,5,0
+E2,Disappointment,E,,gpt,ProtoMotions,complete,49.49365447,6.63929636,5,0
+E2,Disappointment,E,,gpt,SONIC,complete,54.35116438,2.85213712,5,0
+E2,Disappointment,E,,gpt,GR00T-WBC,complete,51.9267004,3.251310378,5,0
+E2,Disappointment,E,,claude,TWIST,complete,57.82636653,3.513131305,5,0
+E2,Disappointment,E,,claude,ProtoMotions,complete,45.42982636,5.612586917,5,0
+E2,Disappointment,E,,claude,SONIC,complete,50.05152615,1.310886962,5,0
+E2,Disappointment,E,,claude,GR00T-WBC,complete,50.88359579,1.787901299,5,0
+E3,Anger and dissatisfaction,E,,gpt,TWIST,complete,54.07405776,2.874541702,5,0
+E3,Anger and dissatisfaction,E,,gpt,ProtoMotions,complete,64.49688591,5.127261204,5,0
+E3,Anger and dissatisfaction,E,,gpt,SONIC,complete,54.93084374,2.738085724,5,0
+E3,Anger and dissatisfaction,E,,gpt,GR00T-WBC,complete,52.06758232,2.989782503,5,0
+E3,Anger and dissatisfaction,E,,claude,TWIST,complete,69.54039479,4.203653071,5,0
+E3,Anger and dissatisfaction,E,,claude,ProtoMotions,complete,68.24119253,1.294327116,5,0
+E3,Anger and dissatisfaction,E,,claude,SONIC,complete,72.43576723,0.8320114849,5,0
+E3,Anger and dissatisfaction,E,,claude,GR00T-WBC,complete,58.27014046,2.385815008,5,0
+E4,Surprise,E,,gpt,TWIST,complete,70.43819533,1.236279541,5,0
+E4,Surprise,E,,gpt,ProtoMotions,complete,64.35123456,2.808714952,5,0
+E4,Surprise,E,,gpt,SONIC,complete,70.93818933,1.320407225,5,0
+E4,Surprise,E,,gpt,GR00T-WBC,complete,68.4654136,2.477029714,5,0
+E4,Surprise,E,,claude,TWIST,complete,77.10434492,2.630824092,5,0
+E4,Surprise,E,,claude,ProtoMotions,complete,69.02102438,3.016774729,5,0
+E4,Surprise,E,,claude,SONIC,complete,71.92423255,1.03695308,5,0
+E4,Surprise,E,,claude,GR00T-WBC,complete,73.40901549,1.659228302,5,0
+E5,Pride,E,,gpt,TWIST,complete,83.24487946,4.05289535,5,0
+E5,Pride,E,,gpt,ProtoMotions,complete,66.13360917,6.208582325,5,0
+E5,Pride,E,,gpt,SONIC,complete,83.48470159,4.766865826,5,0
+E5,Pride,E,,gpt,GR00T-WBC,complete,79.80114371,5.147259435,5,0
+E5,Pride,E,,claude,TWIST,complete,73.59916617,1.021762322,5,0
+E5,Pride,E,,claude,ProtoMotions,complete,12.24436704,27.37923704,5,4
+E5,Pride,E,,claude,SONIC,complete,85.6802583,2.534794853,5,0
+E5,Pride,E,,claude,GR00T-WBC,complete,79.12362713,3.031926505,5,0
+E6,Fear and retreat,E,,gpt,TWIST,complete,52.80096163,4.552022786,5,0
+E6,Fear and retreat,E,,gpt,ProtoMotions,complete,59.16722634,2.932324401,5,0
+E6,Fear and retreat,E,,gpt,SONIC,complete,68.45155158,0.426806019,5,0
+E6,Fear and retreat,E,,gpt,GR00T-WBC,complete,76.15654866,2.240158642,5,0
+E6,Fear and retreat,E,,claude,TWIST,generation_failed,NA,NA,0,0
+E6,Fear and retreat,E,,claude,ProtoMotions,generation_failed,NA,NA,0,0
+E6,Fear and retreat,E,,claude,SONIC,generation_failed,NA,NA,0,0
+E6,Fear and retreat,E,,claude,GR00T-WBC,generation_failed,NA,NA,0,0
+S1,Wave hello,S,,gpt,TWIST,complete,92.20942099,3.821724632,5,0
+S1,Wave hello,S,,gpt,ProtoMotions,complete,56.10297453,13.21102682,5,0
+S1,Wave hello,S,,gpt,SONIC,complete,91.77094504,2.614691886,5,0
+S1,Wave hello,S,,gpt,GR00T-WBC,complete,90.93487629,2.36946132,5,0
+S1,Wave hello,S,,claude,TWIST,complete,58.27115213,15.79394724,5,0
+S1,Wave hello,S,,claude,ProtoMotions,complete,65.04698788,8.419607063,5,0
+S1,Wave hello,S,,claude,SONIC,complete,78.47419744,2.10615451,5,0
+S1,Wave hello,S,,claude,GR00T-WBC,complete,76.13894534,1.366516865,5,0
+S2,Bow in greeting,S,,gpt,TWIST,complete,77.28998388,2.735771608,5,0
+S2,Bow in greeting,S,,gpt,ProtoMotions,complete,53.74854826,8.388768424,5,0
+S2,Bow in greeting,S,,gpt,SONIC,complete,56.93447982,4.162432051,5,0
+S2,Bow in greeting,S,,gpt,GR00T-WBC,complete,64.75874841,4.773854553,5,0
+S2,Bow in greeting,S,,claude,TWIST,complete,89.58813291,1.588518904,5,0
+S2,Bow in greeting,S,,claude,ProtoMotions,complete,79.4440094,7.588038152,5,0
+S2,Bow in greeting,S,,claude,SONIC,complete,88.03837038,2.017726766,5,0
+S2,Bow in greeting,S,,claude,GR00T-WBC,complete,83.8351549,2.623916555,5,0
+S3,Handshake,S,,gpt,TWIST,complete,85.68356846,2.187644344,5,0
+S3,Handshake,S,,gpt,ProtoMotions,complete,82.90936253,2.904558162,5,0
+S3,Handshake,S,,gpt,SONIC,complete,90.94317898,2.993324105,5,0
+S3,Handshake,S,,gpt,GR00T-WBC,complete,83.074607,2.677945315,5,0
+S3,Handshake,S,,claude,TWIST,complete,89.91020039,2.081630237,5,0
+S3,Handshake,S,,claude,ProtoMotions,complete,82.97503021,6.742177569,5,0
+S3,Handshake,S,,claude,SONIC,complete,91.56753042,2.140074874,5,0
+S3,Handshake,S,,claude,GR00T-WBC,complete,84.99907071,4.371725629,5,0
+S4,High five,S,,gpt,TWIST,complete,89.5005786,2.141537118,5,0
+S4,High five,S,,gpt,ProtoMotions,complete,82.84997095,4.860662197,5,0
+S4,High five,S,,gpt,SONIC,complete,91.73803392,1.117854958,5,0
+S4,High five,S,,gpt,GR00T-WBC,complete,87.06759714,3.934134753,5,0
+S4,High five,S,,claude,TWIST,complete,87.85225241,3.390948701,5,0
+S4,High five,S,,claude,ProtoMotions,complete,79.33564739,5.907485839,5,0
+S4,High five,S,,claude,SONIC,complete,90.08883054,2.386443597,5,0
+S4,High five,S,,claude,GR00T-WBC,complete,84.21474887,1.825780751,5,0
+S5,Fist bump,S,,gpt,TWIST,complete,91.27985187,3.130917773,5,0
+S5,Fist bump,S,,gpt,ProtoMotions,complete,73.41532725,2.218651387,5,0
+S5,Fist bump,S,,gpt,SONIC,complete,90.80284589,1.226849605,5,0
+S5,Fist bump,S,,gpt,GR00T-WBC,complete,84.7663784,2.535304208,5,0
+S5,Fist bump,S,,claude,TWIST,complete,75.80612147,1.792294451,5,0
+S5,Fist bump,S,,claude,ProtoMotions,complete,64.40322379,5.250932751,5,0
+S5,Fist bump,S,,claude,SONIC,complete,72.81204846,7.203871028,5,0
+S5,Fist bump,S,,claude,GR00T-WBC,complete,75.98993349,2.462900255,5,0
+S6,Beckon someone closer,S,,gpt,TWIST,complete,95.10696936,1.916465263,5,0
+S6,Beckon someone closer,S,,gpt,ProtoMotions,complete,85.92215349,2.911486256,5,0
+S6,Beckon someone closer,S,,gpt,SONIC,complete,96.61088872,2.104675301,5,0
+S6,Beckon someone closer,S,,gpt,GR00T-WBC,complete,89.06992573,3.6488258,5,0
+S6,Beckon someone closer,S,,claude,TWIST,complete,62.85425539,2.610366255,5,0
+S6,Beckon someone closer,S,,claude,ProtoMotions,complete,60.83154633,4.11465694,5,0
+S6,Beckon someone closer,S,,claude,SONIC,complete,66.46200812,1.982860058,5,0
+S6,Beckon someone closer,S,,claude,GR00T-WBC,complete,67.41631996,1.405792168,5,0
+S7,Point at the left target,S,,gpt,TWIST,complete,95.44256106,1.974712766,5,0
+S7,Point at the left target,S,,gpt,ProtoMotions,complete,76.12130933,14.8645164,5,0
+S7,Point at the left target,S,,gpt,SONIC,complete,95.44563116,2.139087656,5,0
+S7,Point at the left target,S,,gpt,GR00T-WBC,complete,89.79928934,2.669409002,5,0
+S7,Point at the left target,S,,claude,TWIST,complete,75.8908499,4.864960272,5,0
+S7,Point at the left target,S,,claude,ProtoMotions,complete,64.05699177,6.303981506,5,0
+S7,Point at the left target,S,,claude,SONIC,complete,75.23285457,2.397876698,5,0
+S7,Point at the left target,S,,claude,GR00T-WBC,complete,70.58327404,2.515719097,5,0
+S8,Point at the right target,S,,gpt,TWIST,complete,91.63235515,2.104058673,5,0
+S8,Point at the right target,S,,gpt,ProtoMotions,complete,78.15595308,8.682507857,5,0
+S8,Point at the right target,S,,gpt,SONIC,complete,91.40216534,2.04735911,5,0
+S8,Point at the right target,S,,gpt,GR00T-WBC,complete,90.1770651,2.64175486,5,0
+S8,Point at the right target,S,,claude,TWIST,complete,72.59700307,1.756691745,5,0
+S8,Point at the right target,S,,claude,ProtoMotions,complete,67.78086621,2.133246975,5,0
+S8,Point at the right target,S,,claude,SONIC,complete,73.73584121,1.490258551,5,0
+S8,Point at the right target,S,,claude,GR00T-WBC,complete,67.193348,2.321909754,5,0
+M1,Walk forward at 0.5 m/s,M,,gpt,TWIST,complete,48.28661984,4.125897479,5,0
+M1,Walk forward at 0.5 m/s,M,,gpt,ProtoMotions,complete,43.33333333,0,5,0
+M1,Walk forward at 0.5 m/s,M,,gpt,SONIC,complete,54.72670559,1.956527225,5,0
+M1,Walk forward at 0.5 m/s,M,,gpt,GR00T-WBC,complete,76.71782234,4.344053326,5,0
+M1,Walk forward at 0.5 m/s,M,,claude,TWIST,generation_failed,NA,NA,0,0
+M1,Walk forward at 0.5 m/s,M,,claude,ProtoMotions,generation_failed,NA,NA,0,0
+M1,Walk forward at 0.5 m/s,M,,claude,SONIC,generation_failed,NA,NA,0,0
+M1,Walk forward at 0.5 m/s,M,,claude,GR00T-WBC,generation_failed,NA,NA,0,0
+M2,Run at 2 m/s,M,,gpt,TWIST,complete,9.681274738,0.1477029591,5,0
+M2,Run at 2 m/s,M,,gpt,ProtoMotions,complete,26.77145149,0.5656870698,5,0
+M2,Run at 2 m/s,M,,gpt,SONIC,complete,26.80786872,0.3924123282,5,0
+M2,Run at 2 m/s,M,,gpt,GR00T-WBC,complete,0,0,5,5
+M2,Run at 2 m/s,M,,claude,TWIST,generation_failed,NA,NA,0,0
+M2,Run at 2 m/s,M,,claude,ProtoMotions,generation_failed,NA,NA,0,0
+M2,Run at 2 m/s,M,,claude,SONIC,generation_failed,NA,NA,0,0
+M2,Run at 2 m/s,M,,claude,GR00T-WBC,generation_failed,NA,NA,0,0
+M3,Walk backward,M,,gpt,TWIST,complete,43.3012149,13.10055654,5,0
+M3,Walk backward,M,,gpt,ProtoMotions,complete,55.78573651,1.005946089,5,0
+M3,Walk backward,M,,gpt,SONIC,complete,55.6005672,0.2813647911,5,0
+M3,Walk backward,M,,gpt,GR00T-WBC,complete,92.92987635,5.518737244,5,0
+M3,Walk backward,M,,claude,TWIST,generation_failed,NA,NA,0,0
+M3,Walk backward,M,,claude,ProtoMotions,generation_failed,NA,NA,0,0
+M3,Walk backward,M,,claude,SONIC,generation_failed,NA,NA,0,0
+M3,Walk backward,M,,claude,GR00T-WBC,generation_failed,NA,NA,0,0
+M4,Move sideways,M,,gpt,TWIST,complete,43.69180807,12.01134626,5,0
+M4,Move sideways,M,,gpt,ProtoMotions,complete,57.10724127,0.8782352229,5,0
+M4,Move sideways,M,,gpt,SONIC,complete,57.5,0,5,0
+M4,Move sideways,M,,gpt,GR00T-WBC,complete,88.12319005,1.593838181,5,0
+M4,Move sideways,M,,claude,TWIST,generation_failed,NA,NA,0,0
+M4,Move sideways,M,,claude,ProtoMotions,generation_failed,NA,NA,0,0
+M4,Move sideways,M,,claude,SONIC,generation_failed,NA,NA,0,0
+M4,Move sideways,M,,claude,GR00T-WBC,generation_failed,NA,NA,0,0
+M5,Turn in place,M,,gpt,TWIST,complete,37.67226965,1.888025688,5,0
+M5,Turn in place,M,,gpt,ProtoMotions,complete,58.40745685,3.701028487,5,0
+M5,Turn in place,M,,gpt,SONIC,complete,83.64588186,0.792300579,5,0
+M5,Turn in place,M,,gpt,GR00T-WBC,complete,64.59840924,2.446908421,5,0
+M5,Turn in place,M,,claude,TWIST,generation_failed,NA,NA,0,0
+M5,Turn in place,M,,claude,ProtoMotions,generation_failed,NA,NA,0,0
+M5,Turn in place,M,,claude,SONIC,generation_failed,NA,NA,0,0
+M5,Turn in place,M,,claude,GR00T-WBC,generation_failed,NA,NA,0,0
+M6,Vertical jump,M,,gpt,TWIST,complete,15,0,5,0
+M6,Vertical jump,M,,gpt,ProtoMotions,complete,15,0,5,0
+M6,Vertical jump,M,,gpt,SONIC,complete,15,0,5,0
+M6,Vertical jump,M,,gpt,GR00T-WBC,complete,15,0,5,0
+M6,Vertical jump,M,,claude,TWIST,generation_failed,NA,NA,0,0
+M6,Vertical jump,M,,claude,ProtoMotions,generation_failed,NA,NA,0,0
+M6,Vertical jump,M,,claude,SONIC,generation_failed,NA,NA,0,0
+M6,Vertical jump,M,,claude,GR00T-WBC,generation_failed,NA,NA,0,0
+M7,Standing long jump,M,,gpt,TWIST,complete,15,0,5,0
+M7,Standing long jump,M,,gpt,ProtoMotions,complete,15,0,5,0
+M7,Standing long jump,M,,gpt,SONIC,complete,15,0,5,0
+M7,Standing long jump,M,,gpt,GR00T-WBC,complete,15,0,5,0
+M7,Standing long jump,M,,claude,TWIST,generation_failed,NA,NA,0,0
+M7,Standing long jump,M,,claude,ProtoMotions,generation_failed,NA,NA,0,0
+M7,Standing long jump,M,,claude,SONIC,generation_failed,NA,NA,0,0
+M7,Standing long jump,M,,claude,GR00T-WBC,generation_failed,NA,NA,0,0
+M8,Three squats,M,,gpt,TWIST,complete,64.61461897,0.3635875204,5,0
+M8,Three squats,M,,gpt,ProtoMotions,complete,53.5230765,1.388331254,5,0
+M8,Three squats,M,,gpt,SONIC,complete,61.85418121,0.4038635093,5,0
+M8,Three squats,M,,gpt,GR00T-WBC,complete,63.94465397,0.386107255,5,0
+M8,Three squats,M,,claude,TWIST,complete,100,0,5,0
+M8,Three squats,M,,claude,ProtoMotions,complete,62.929667,1.388520562,5,0
+M8,Three squats,M,,claude,SONIC,complete,85,0,5,0
+M8,Three squats,M,,claude,GR00T-WBC,complete,98.57917708,0.5758622912,5,0
+M9,Step over an obstacle,M,,gpt,TWIST,complete,0,0,5,5
+M9,Step over an obstacle,M,,gpt,ProtoMotions,complete,11.12006071,24.86521167,5,4
+M9,Step over an obstacle,M,,gpt,SONIC,complete,0,0,5,5
+M9,Step over an obstacle,M,,gpt,GR00T-WBC,complete,0,0,5,5
+M9,Step over an obstacle,M,,claude,TWIST,generation_failed,NA,NA,0,0
+M9,Step over an obstacle,M,,claude,ProtoMotions,generation_failed,NA,NA,0,0
+M9,Step over an obstacle,M,,claude,SONIC,generation_failed,NA,NA,0,0
+M9,Step over an obstacle,M,,claude,GR00T-WBC,generation_failed,NA,NA,0,0
+M10,Sit on a chair,M,,gpt,TWIST,complete,0,0,5,5
+M10,Sit on a chair,M,,gpt,ProtoMotions,complete,20,44.72135955,5,4
+M10,Sit on a chair,M,,gpt,SONIC,complete,43.33333333,0,5,0
+M10,Sit on a chair,M,,gpt,GR00T-WBC,complete,43.67333333,0.3871070289,5,0
+M10,Sit on a chair,M,,claude,TWIST,generation_failed,NA,NA,0,0
+M10,Sit on a chair,M,,claude,ProtoMotions,generation_failed,NA,NA,0,0
+M10,Sit on a chair,M,,claude,SONIC,generation_failed,NA,NA,0,0
+M10,Sit on a chair,M,,claude,GR00T-WBC,generation_failed,NA,NA,0,0
+R1,Traffic: stop,R,traffic,gpt,TWIST,complete,71.27184468,0.3753130427,5,0
+R1,Traffic: stop,R,traffic,gpt,ProtoMotions,complete,66.71610974,0.3592632351,5,0
+R1,Traffic: stop,R,traffic,gpt,SONIC,complete,68.22482371,0.01727584567,5,0
+R1,Traffic: stop,R,traffic,gpt,GR00T-WBC,complete,70.48650024,0.3773064663,5,0
+R1,Traffic: stop,R,traffic,claude,TWIST,complete,59.90593306,0.4063502269,5,0
+R1,Traffic: stop,R,traffic,claude,ProtoMotions,complete,55.01521294,0.4480007912,5,0
+R1,Traffic: stop,R,traffic,claude,SONIC,complete,59.34906236,0.4383164438,5,0
+R1,Traffic: stop,R,traffic,claude,GR00T-WBC,complete,65.3714,0.002410789973,5,0
+R2,Traffic: proceed straight,R,traffic,gpt,TWIST,complete,73.85899815,0.02298550338,5,0
+R2,Traffic: proceed straight,R,traffic,gpt,ProtoMotions,complete,71.7151122,0.4188365256,5,0
+R2,Traffic: proceed straight,R,traffic,gpt,SONIC,complete,72.48634089,0.373748725,5,0
+R2,Traffic: proceed straight,R,traffic,gpt,GR00T-WBC,complete,71.96090487,0.46098255,5,0
+R2,Traffic: proceed straight,R,traffic,claude,TWIST,complete,74.23096188,0.4344155453,5,0
+R2,Traffic: proceed straight,R,traffic,claude,ProtoMotions,complete,71.67756183,0.6933260077,5,0
+R2,Traffic: proceed straight,R,traffic,claude,SONIC,complete,73.09254901,0.3765896441,5,0
+R2,Traffic: proceed straight,R,traffic,claude,GR00T-WBC,complete,72.2998659,0.5824037121,5,0
+R3,Traffic: turn left,R,traffic,gpt,TWIST,complete,25.64422773,0.9272311109,5,0
+R3,Traffic: turn left,R,traffic,gpt,ProtoMotions,complete,5.346845425,0.2974397607,5,0
+R3,Traffic: turn left,R,traffic,gpt,SONIC,complete,12.77957439,0.3822178802,5,0
+R3,Traffic: turn left,R,traffic,gpt,GR00T-WBC,complete,17.10770971,0.7384983496,5,0
+R3,Traffic: turn left,R,traffic,claude,TWIST,complete,51.78430077,0.720351589,5,0
+R3,Traffic: turn left,R,traffic,claude,ProtoMotions,complete,39.33325343,0.1293482502,5,0
+R3,Traffic: turn left,R,traffic,claude,SONIC,complete,47.86971288,0.5955257104,5,0
+R3,Traffic: turn left,R,traffic,claude,GR00T-WBC,complete,51.83434831,0.5881880652,5,0
+R4,Traffic: turn right,R,traffic,gpt,TWIST,complete,72.34512785,0.5641923317,5,0
+R4,Traffic: turn right,R,traffic,gpt,ProtoMotions,complete,57.55147895,0.6748991877,5,0
+R4,Traffic: turn right,R,traffic,gpt,SONIC,complete,67.61839506,0.3641625512,5,0
+R4,Traffic: turn right,R,traffic,gpt,GR00T-WBC,complete,70.37705486,0.4544837905,5,0
+R4,Traffic: turn right,R,traffic,claude,TWIST,complete,2.5,0,5,0
+R4,Traffic: turn right,R,traffic,claude,ProtoMotions,complete,2.5,0,5,0
+R4,Traffic: turn right,R,traffic,claude,SONIC,complete,2.5,0,5,0
+R4,Traffic: turn right,R,traffic,claude,GR00T-WBC,complete,2.333333333,0.3726779962,5,0
+R5,Traffic: slow down,R,traffic,gpt,TWIST,complete,79.42563966,0.4442500084,5,0
+R5,Traffic: slow down,R,traffic,gpt,ProtoMotions,complete,78.21784616,0.6364301048,5,0
+R5,Traffic: slow down,R,traffic,gpt,SONIC,complete,78.20403011,0.4570413313,5,0
+R5,Traffic: slow down,R,traffic,gpt,GR00T-WBC,complete,78.04468725,0.4545074359,5,0
+R5,Traffic: slow down,R,traffic,claude,TWIST,complete,74.47553563,0.4327540639,5,0
+R5,Traffic: slow down,R,traffic,claude,ProtoMotions,complete,55.55169449,0.6564145573,5,0
+R5,Traffic: slow down,R,traffic,claude,SONIC,complete,69.5084243,0.4600729999,5,0
+R5,Traffic: slow down,R,traffic,claude,GR00T-WBC,complete,73.14951097,0.001400032518,5,0
+R6,Traffic: pull over,R,traffic,gpt,TWIST,complete,55.29648896,0.3532651438,5,0
+R6,Traffic: pull over,R,traffic,gpt,ProtoMotions,complete,27.04203175,1.115264552,5,0
+R6,Traffic: pull over,R,traffic,gpt,SONIC,complete,51.34937378,0.3655980967,5,0
+R6,Traffic: pull over,R,traffic,gpt,GR00T-WBC,complete,60.60250781,0.02309220711,5,0
+R6,Traffic: pull over,R,traffic,claude,TWIST,generation_failed,NA,NA,0,0
+R6,Traffic: pull over,R,traffic,claude,ProtoMotions,generation_failed,NA,NA,0,0
+R6,Traffic: pull over,R,traffic,claude,SONIC,generation_failed,NA,NA,0,0
+R6,Traffic: pull over,R,traffic,claude,GR00T-WBC,generation_failed,NA,NA,0,0
+R7,Carrier deck: launch authorization,R,deck,gpt,TWIST,complete,34.56979924,0.4160649061,5,0
+R7,Carrier deck: launch authorization,R,deck,gpt,ProtoMotions,complete,30.30982216,0.1668901531,5,0
+R7,Carrier deck: launch authorization,R,deck,gpt,SONIC,complete,30.92768416,0.1289109494,5,0
+R7,Carrier deck: launch authorization,R,deck,gpt,GR00T-WBC,complete,29.15803891,0.4581697497,5,0
+R7,Carrier deck: launch authorization,R,deck,claude,TWIST,generation_failed,NA,NA,0,0
+R7,Carrier deck: launch authorization,R,deck,claude,ProtoMotions,generation_failed,NA,NA,0,0
+R7,Carrier deck: launch authorization,R,deck,claude,SONIC,generation_failed,NA,NA,0,0
+R7,Carrier deck: launch authorization,R,deck,claude,GR00T-WBC,generation_failed,NA,NA,0,0
+R8,Carrier deck: spread wings,R,deck,gpt,TWIST,complete,33.67854676,0.02566664229,5,0
+R8,Carrier deck: spread wings,R,deck,gpt,ProtoMotions,complete,23.0526023,0.9053545024,5,0
+R8,Carrier deck: spread wings,R,deck,gpt,SONIC,complete,32.28577418,0.3723934294,5,0
+R8,Carrier deck: spread wings,R,deck,gpt,GR00T-WBC,complete,34.93567973,0.3827808883,5,0
+R8,Carrier deck: spread wings,R,deck,claude,TWIST,complete,27.5799747,0.02903029976,5,0
+R8,Carrier deck: spread wings,R,deck,claude,ProtoMotions,complete,34.8347663,0.09135935279,5,0
+R8,Carrier deck: spread wings,R,deck,claude,SONIC,complete,27.40990349,0.1123085415,5,0
+R8,Carrier deck: spread wings,R,deck,claude,GR00T-WBC,complete,25.53418971,0.03814673051,5,0
+R9,Carrier deck: fold wings,R,deck,gpt,TWIST,complete,57.75631759,0.03186064877,5,0
+R9,Carrier deck: fold wings,R,deck,gpt,ProtoMotions,complete,56.2969185,0.3714225674,5,0
+R9,Carrier deck: fold wings,R,deck,gpt,SONIC,complete,56.35065683,0.0216880686,5,0
+R9,Carrier deck: fold wings,R,deck,gpt,GR00T-WBC,complete,55.5283226,0.3680021022,5,0
+R9,Carrier deck: fold wings,R,deck,claude,TWIST,generation_failed,NA,NA,0,0
+R9,Carrier deck: fold wings,R,deck,claude,ProtoMotions,generation_failed,NA,NA,0,0
+R9,Carrier deck: fold wings,R,deck,claude,SONIC,generation_failed,NA,NA,0,0
+R9,Carrier deck: fold wings,R,deck,claude,GR00T-WBC,generation_failed,NA,NA,0,0
+R10,Carrier deck: stop,R,deck,gpt,TWIST,complete,84.26858011,0.5158504227,5,0
+R10,Carrier deck: stop,R,deck,gpt,ProtoMotions,complete,46.36631318,42.3429674,5,2
+R10,Carrier deck: stop,R,deck,gpt,SONIC,complete,84.37232719,0.02112304281,5,0
+R10,Carrier deck: stop,R,deck,gpt,GR00T-WBC,complete,82.52788608,0.3687195063,5,0
+R10,Carrier deck: stop,R,deck,claude,TWIST,generation_failed,NA,NA,0,0
+R10,Carrier deck: stop,R,deck,claude,ProtoMotions,generation_failed,NA,NA,0,0
+R10,Carrier deck: stop,R,deck,claude,SONIC,generation_failed,NA,NA,0,0
+R10,Carrier deck: stop,R,deck,claude,GR00T-WBC,generation_failed,NA,NA,0,0
+R11,K/DA POP/STARS: fixed dance excerpt,R,game,gpt,TWIST,complete,60.30538119,0.7734365882,5,0
+R11,K/DA POP/STARS: fixed dance excerpt,R,game,gpt,ProtoMotions,complete,36.80606526,0.7047016914,5,0
+R11,K/DA POP/STARS: fixed dance excerpt,R,game,gpt,SONIC,complete,68.33946019,0.6936373314,5,0
+R11,K/DA POP/STARS: fixed dance excerpt,R,game,gpt,GR00T-WBC,complete,73.09315156,0.5899872004,5,0
+R11,K/DA POP/STARS: fixed dance excerpt,R,game,claude,TWIST,complete,70.63496571,0.7336678352,5,0
+R11,K/DA POP/STARS: fixed dance excerpt,R,game,claude,ProtoMotions,complete,33.84280179,0.3902647009,5,0
+R11,K/DA POP/STARS: fixed dance excerpt,R,game,claude,SONIC,complete,73.411751,0.4836674626,5,0
+R11,K/DA POP/STARS: fixed dance excerpt,R,game,claude,GR00T-WBC,complete,68.96026542,0.4526949056,5,0
+R12,K/DA MORE: fixed dance excerpt,R,game,gpt,TWIST,complete,37.05887196,0.1946928256,5,0
+R12,K/DA MORE: fixed dance excerpt,R,game,gpt,ProtoMotions,complete,12.53126576,0.6824120432,5,0
+R12,K/DA MORE: fixed dance excerpt,R,game,gpt,SONIC,complete,33.94564408,0.02933526431,5,0
+R12,K/DA MORE: fixed dance excerpt,R,game,gpt,GR00T-WBC,complete,37.48300392,0.3510722978,5,0
+R12,K/DA MORE: fixed dance excerpt,R,game,claude,TWIST,complete,40.89368146,0.5586113017,5,0
+R12,K/DA MORE: fixed dance excerpt,R,game,claude,ProtoMotions,complete,28.6125138,1.462018184,5,0
+R12,K/DA MORE: fixed dance excerpt,R,game,claude,SONIC,complete,38.48688895,0.3901842964,5,0
+R12,K/DA MORE: fixed dance excerpt,R,game,claude,GR00T-WBC,complete,40.68801537,0.002363332504,5,0
+R13,Just Dance 2025: Poker Face excerpt,R,game,gpt,TWIST,complete,33.36464737,1.083031723,5,0
+R13,Just Dance 2025: Poker Face excerpt,R,game,gpt,ProtoMotions,complete,15.45652773,14.16294819,5,2
+R13,Just Dance 2025: Poker Face excerpt,R,game,gpt,SONIC,complete,29.64738359,0.714569732,5,0
+R13,Just Dance 2025: Poker Face excerpt,R,game,gpt,GR00T-WBC,complete,29.75260805,0.7454019615,5,0
+R13,Just Dance 2025: Poker Face excerpt,R,game,claude,TWIST,complete,21.5395317,0.0145355536,5,0
+R13,Just Dance 2025: Poker Face excerpt,R,game,claude,ProtoMotions,complete,19.81882829,0.3144518925,5,0
+R13,Just Dance 2025: Poker Face excerpt,R,game,claude,SONIC,complete,20.11403333,0.01505376611,5,0
+R13,Just Dance 2025: Poker Face excerpt,R,game,claude,GR00T-WBC,complete,17.41402327,0.002936813639,5,0
+R14,Just Dance 2025: Basket Case excerpt,R,game,gpt,TWIST,complete,40.17029354,0.4868329249,5,0
+R14,Just Dance 2025: Basket Case excerpt,R,game,gpt,ProtoMotions,complete,37.71031698,1.124962421,5,0
+R14,Just Dance 2025: Basket Case excerpt,R,game,gpt,SONIC,complete,39.08678645,0.4520207631,5,0
+R14,Just Dance 2025: Basket Case excerpt,R,game,gpt,GR00T-WBC,complete,37.34230778,0.04983818589,5,0
+R14,Just Dance 2025: Basket Case excerpt,R,game,claude,TWIST,generation_failed,NA,NA,0,0
+R14,Just Dance 2025: Basket Case excerpt,R,game,claude,ProtoMotions,generation_failed,NA,NA,0,0
+R14,Just Dance 2025: Basket Case excerpt,R,game,claude,SONIC,generation_failed,NA,NA,0,0
+R14,Just Dance 2025: Basket Case excerpt,R,game,claude,GR00T-WBC,generation_failed,NA,NA,0,0

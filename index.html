@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4f3ef">
+  <meta name="description" content="Explore 38 language-to-motion tasks on Unitree G1. Compare GPT and Claude motion planning with four pretrained humanoid whole-body controllers.">
+  <title>WBC-TaskBench-38 · Video Atlas</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#explore">Skip to task videos</a>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon" aria-hidden="true">W</span>WBC<span class="brand-light">/</span>TaskBench<span class="brand-count">38</span></a>
+    <nav aria-label="Main navigation"><a href="#explore">Video atlas</a><a href="#results">Results</a><a href="#protocol">Protocol</a><a class="repo-link" href="data/protocol.md">Data & notes <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow"><span class="live-dot"></span> LANGUAGE → MOTION → EXECUTION</p>
+        <h1 id="hero-title">From words<br>to <span>whole-body motion.</span></h1>
+        <p class="lead">A video atlas of language-guided humanoid control.<br>Two language planners. Four frozen controllers. One G1.</p>
+        <div class="hero-actions"><a class="button dark" href="#explore">Explore the 38 tasks <span aria-hidden="true">↓</span></a><a class="text-link" href="#protocol">How we evaluate <span aria-hidden="true">↗</span></a></div>
+        <p class="pilot-label">Historical baseline comparison <span>·</span> Uncalibrated pilot</p>
+      </div>
+      <div class="hero-visual" aria-label="Four recorded G1 simulation examples">
+        <div class="visual-label"><span>UNITREE G1 / SIMULATION</span><span>01—04</span></div>
+        <div class="robot-strip">
+          <figure><img src="assets/emotion.webp" alt="G1 raising its arms in celebration"><figcaption><i class="dot emotion"></i>Emotion</figcaption></figure>
+          <figure><img src="assets/social.webp" alt="G1 waving hello"><figcaption><i class="dot social"></i>Social</figcaption></figure>
+          <figure><img src="assets/motor.webp" alt="G1 performing a squat"><figcaption><i class="dot motor"></i>Motor</figcaption></figure>
+          <figure><img src="assets/prescribed.webp" alt="G1 performing a traffic gesture"><figcaption><i class="dot prescribed"></i>Prescribed</figcaption></figure>
+        </div>
+        <div class="visual-footer"><span>Recorded simulation states</span><span>Four task families ↗</span></div>
+      </div>
+    </section>
+    <div class="stats wrap" aria-label="Benchmark scale"><div><strong>38</strong><span>language tasks</span></div><div><strong>4</strong><span>frozen WBCs</span></div><div><strong>5</strong><span>matched initial conditions</span></div><div><strong>2</strong><span>language planners</span></div></div>
+    <section id="explore" class="atlas wrap" aria-labelledby="atlas-title">
+      <div class="section-heading"><div><p class="eyebrow">THE VIDEO ATLAS</p><h2 id="atlas-title">Same task. Different executions.</h2></div><p>Open a task to compare both planners.<br>Every video shows all four controllers in two views.</p></div>
+      <div class="explore-controls">
+        <div class="category-tabs" role="group" aria-label="Task categories"><button class="active" data-category="all" aria-pressed="true">All <small>38</small></button><button data-category="E" aria-pressed="false">Emotion <small>6</small></button><button data-category="S" aria-pressed="false">Social <small>8</small></button><button data-category="M" aria-pressed="false">Motor <small>10</small></button><button data-category="R" aria-pressed="false">Prescribed <small>14</small></button></div>
+        <div class="filter-row"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search tasks · 搜索任务" aria-label="Search tasks"></label><label class="filter-label">Show <select id="status-filter"><option value="all">All tasks</option><option value="paired">Both planners scored</option><option value="failed">Claude generation failed</option></select></label><span id="visible-count" role="status" aria-live="polite">Loading tasks…</span></div>
+      </div>
+      <div id="task-sections"><div class="loading">Loading the video atlas…</div></div>
+      <p id="no-results" hidden>No matching tasks. Try another name or filter.</p>
+    </section>
+    <section id="results" class="results-section" aria-labelledby="results-title"><div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow">A COMMON COMPARISON SET</p><h2 id="results-title">Read the scores with the coverage.</h2></div><a class="text-link" href="data/scores.csv" download>Download task scores ↓</a></div>
+      <div class="result-layout"><div class="results-copy"><span class="pill">23 / 38 shared scorable tasks</span><h3>Generation and execution<br>are separate outcomes.</h3><p>Claude produced a valid reference for 23 tasks. The remaining 15 tasks have no controller execution score. Their absence is kept visible throughout this atlas.</p><p>These means compare the same 23 tasks. A complete 38-task Claude mean is unavailable.</p><div class="planner-legend"><span><i class="dot gpt"></i>GPT historical baseline</span><span><i class="dot claude"></i>Claude new evaluation</span></div></div><div id="results-chart" aria-label="Shared-task mean scores"></div></div>
+      <div class="coverage-row" id="coverage"></div>
+    </div></section>
+    <section id="protocol" class="protocol wrap" aria-labelledby="protocol-title">
+      <div class="section-heading"><div><p class="eyebrow">HOW TO READ THIS BENCHMARK</p><h2 id="protocol-title">Language planning, physical execution.</h2></div></div>
+      <div class="pipeline"><div><span>01</span><h3>Language instruction</h3><p>The same task text and duration are supplied to each planner.</p></div><div><span>02</span><h3>Reference motion</h3><p>GPT or Claude generates keyframes, followed by smoothing and technical validation.</p></div><div><span>03</span><h3>Frozen WBC execution</h3><p>TWIST, ProtoMotions, SONIC and GR00T-WBC execute on the same simulated G1.</p></div><div><span>04</span><h3>Task-specific evaluation</h3><p>Recorded physics, reference comparisons and a fixed GPT visual judge.</p></div></div>
+      <div class="method-grid"><details open><summary>Scoring across the four task families</summary><div class="scoring-rules"><p><b>Emotion</b> Visual semantics 60 · MPJPE tracking 25 · Physical execution 15</p><p><b>Social</b> Visual semantics 40 · MPJPE tracking 45 · Physical execution 15</p><p><b>Motor</b> Quantitative task objectives 85 · Physical execution 15</p><p><b>Prescribed</b> Reference pose 60 · Temporal order 20 · STGCN++ similarity 10 · Visual assessment 10</p></div><p>Visual assessment uses the GPT API. Tracking, objectives, physical checks, reference pose and temporal order use recorded-state rules. STGCN++ is a frozen learned similarity metric.</p></details><details open><summary>What the videos and scores represent</summary><p>Each replay shows one of five fixed initial conditions. Task scores are mean ± sample standard deviation across all five. These conditions are not independent training seeds or repeated language generations.</p><p>Translating motor tasks use a common camera following the reference path. Controllers that deviate substantially can leave the frame; the camera does not conceal that drift.</p><p>Early termination is shown as <b>STOPPED</b>, with no invented continuation. A hard physical failure receives zero for that episode. Generation failure is <b>N/A</b>, not a measured controller zero.</p></details><details><summary>Tracking and physical execution</summary><p>Tracking uses full-trajectory world-coordinate MPJPE: full credit at ≤1 cm, zero at ≥20 cm. Each planner supplies its own reference, so tracking accuracy alone does not establish semantic success.</p><p>Physical points require full execution and joint-limit compliance within 0.02 rad, then combine support-foot slip (7 points) and normalized torque load (8 points). Rule tasks use their separate 60/20/10/10 rubric.</p></details><details><summary>Limits of the historical comparison</summary><p>This comparison does not change only the language model. Task instructions, scoring rules, G1, frozen controllers and initial conditions are matched, but historical generation prompts, repair budgets and some judge settings differ.</p><p>The Claude run allows at most four returned generation requests per task. GPT used different repair histories. E1 camera wording, R3/R8 judge parameters and a documented M2 engineering correction also require care when interpreting differences.</p><p>Visual and STGCN++ proxy scores remain uncalibrated against human ratings. Model names identify the evaluated gateway configurations; upstream identity was not independently verified.</p></details></div>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#">WBC<span class="brand-light">/</span>TaskBench<span class="brand-count">38</span></a><p>Language-to-motion evaluation · Unitree G1 · Simulation study</p><a href="data/protocol.md">Protocol & provenance ↗</a></footer>
+  <dialog id="task-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header"><div><p id="dialog-eyebrow" class="eyebrow"></p><h2 id="dialog-title"></h2><p id="dialog-zh"></p></div><button class="close-button" aria-label="Close task comparison">×</button></div>
+    <div class="dialog-content"><p id="dialog-prompt" class="instruction"></p><div class="playback-bar"><label>Initial condition <select id="scenario"><option value="0">0 · nominal</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></label><div class="transport"><button id="play-both">▶ Play together</button><button id="restart">↺ Reset</button><label>Speed <select id="playback-rate"><option value="0.5">0.5×</option><option value="1" selected>1×</option></select></label></div><button id="copy-link" class="text-button">Copy task link ↗</button></div>
+    <div id="players" class="players"></div><div class="timeline-row"><label for="timeline">Shared time</label><input id="timeline" type="range" min="0" max="6" value="0" step="0.02"><output id="time-label">0.00 / 6.00 s</output></div>
+    <p class="video-note">All four WBCs · rear and side views · real-time replay from saved simulation states</p>
+    <div class="dialog-scores"><h3>Execution scores <span>/ 100</span></h3><p>Task mean ± SD across five fixed initial conditions. The selected condition is shown separately.</p><div class="table-scroll"><table><thead><tr><th scope="col">Controller</th><th scope="col">GPT mean ± SD</th><th scope="col">Claude mean ± SD</th><th scope="col">GPT · selected</th><th scope="col">Claude · selected</th></tr></thead><tbody id="score-body"></tbody></table></div></div>
+    <p class="dialog-caveat">Historical baseline comparison. The planners use their own generated references; prompts, repair histories and some judging settings differ.</p></div>
+  </dialog>
+  <noscript><p class="wrap">Enable JavaScript to browse and compare task videos. The <a href="data/scores.csv">score data</a> and <a href="data/protocol.md">protocol</a> remain available.</p></noscript>
+</body>
+</html>

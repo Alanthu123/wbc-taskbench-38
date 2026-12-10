@@ -1,0 +1,4 @@
+.DS_Store
+*.tmp
+*.partial.mp4
+__pycache__/
