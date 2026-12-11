@@ -14,10 +14,8 @@ const rubrics = {
   R:['Rules · Pose accuracy 60','Rules · Phase order 20','Model · Similarity 10','VLM · Visual semantics 10']
 };
 const scenarioShortLabels = ['Nominal','Alternating joints ±0.015 rad','Reversed joint offsets','Root roll +2°','Root pitch +2°'];
-const familySize = {E:6,S:8,M:10,R:14};
 const dialog = $('#task-dialog');
 
-function isScored(entry){return entry && entry.reference_available && Object.values(entry.models).every(m=>m.n_scored===5 && Number.isFinite(m.mean));}
 function thumbnail(task, planner){
   const entry=task[planner], label=planner==='gpt'?'GPT':'CLAUDE';
   if(!entry.reference_available)return `<div class="thumb thumb-empty"><span class="thumb-label claude-label">${label}</span><strong>N/A</strong><span>No valid reference</span></div>`;
@@ -35,7 +33,6 @@ function renderCards(){
 function renderResults(){
   const rows=state.data.summary.matched_overall;
   $('#results-chart').innerHTML=rows.map(row=>`<div class="bar-group"><div class="bar-name">${esc(row.model)}<span>23 shared tasks</span></div><div class="bar-track"><span class="bar-planner">GPT</span><div class="bar-background"><div class="bar gpt" style="width:${row.gpt_mean}%"></div></div><span class="bar-value">${fmt(row.gpt_mean)}</span></div><div class="bar-track"><span class="bar-planner">Claude</span><div class="bar-background"><div class="bar claude" style="width:${row.claude_mean}%"></div></div><span class="bar-value">${fmt(row.claude_mean)}</span></div></div>`).join('');
-  $('#coverage').innerHTML=Object.keys(categoryNames).map(cat=>{const n=state.data.tasks.filter(t=>t.category===cat&&isScored(t.claude)).length;return `<div><strong>${n}/${familySize[cat]}</strong>${categoryNames[cat]}<small>Claude tasks with an executable reference</small></div>`;}).join('');
 }
 
 function pauseAll(){state.playGeneration++;state.playing=false;$('#play-both').disabled=!state.videos.length;state.videos.forEach(v=>v.pause());cancelAnimationFrame(state.raf);$('#play-both').textContent=state.videos.length===2?'▶ Play together':'▶ Play GPT';}
