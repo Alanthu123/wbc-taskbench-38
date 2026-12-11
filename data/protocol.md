@@ -2,7 +2,7 @@
 
 Compare language-generated motion execution across 38 tasks, four whole-body controllers, and a shared Unitree G1 simulation.
 
-**Historical baseline comparison · Simulation Benchmark**
+**Simulation Benchmark**
 
 | Category | Tasks | Points out of 100 |
 |---|---:|---|
@@ -33,11 +33,11 @@ STGCN++ provides auxiliary feature similarity to reference motions; it is not a 
 
 The Chinese instruction is the executed task contract. English text is a display translation.
 
-## Historical comparison limits
+## Comparison notes
 
-- Task instructions, durations, G1 asset, WBC models, and numerical scoring rules are matched. Historical generation prompts, output schemas, and code versions differ.
+- Task instructions, durations, G1 asset, WBC models, and numerical scoring rules are matched. Generation prompts, output schemas, and code versions differ.
 - Repair budgets differ. Historical GPT E6, M1, and M3 retain 6, 7, and 5 attempt records; Claude permits at most four returned generation requests. Reference availability is not an equal-budget generation-success comparison.
-- Historical R3/R8 visual judging used low reasoning effort and an output-token limit of 1800; the new evaluation used medium and 4096. Historical E1 camera wording was corrected in the new evaluation.
+- Visual judging for GPT-generated R3/R8 motions used low reasoning effort and an output-token limit of 1800; judging for Claude-generated motions used medium and 4096. E1 camera wording was corrected for the Claude evaluation.
 - M2 follows a documented engineering correction. The corrected record is authoritative; original configuration-error records were not selected by score.
 - Results describe the evaluated pipelines and do not isolate a causal effect of the language planner. Visual judgments and auxiliary similarity are automated proxy measures.
 
