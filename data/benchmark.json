@@ -3,7 +3,7 @@
   "title": "WBC-TaskBench-38",
   "subtitle": "Language-to-Motion Evaluation with Pretrained Humanoid Controllers",
   "description": "Compare language-generated motion execution across 38 tasks, four whole-body controllers, and a shared Unitree G1 simulation.",
-  "generated_at": "2026-12-11T03:17:58.282805+00:00",
+  "generated_at": "2026-12-11T04:11:47.946872+00:00",
   "models": [
     "TWIST",
     "ProtoMotions",

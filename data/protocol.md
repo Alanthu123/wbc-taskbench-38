@@ -6,12 +6,12 @@ Compare language-generated motion execution across 38 tasks, four whole-body con
 
 | Category | Tasks | Points out of 100 |
 |---|---:|---|
-|Emotional Expression|6|Visual assessment 60 · Reference tracking 25 · Physical execution 15|
-|Social Interaction|8|Visual assessment 40 · Reference tracking 45 · Physical execution 15|
-|Motor Skills|10|Task objectives 85 · Physical execution 15|
-|Prescribed Actions|14|Reference pose 60 · Temporal order 20 · STGCN++ similarity 10 · Visual assessment 10|
+|Emotional Expression|6|Visual semantics (VLM) 60 · Tracking (MPJPE) (Rules) 25 · Physical performance (Rules) 15|
+|Social Interaction|8|Visual semantics (VLM) 40 · Tracking (MPJPE) (Rules) 45 · Physical performance (Rules) 15|
+|Motor Skills|10|Task metrics (Rules) 85 · Physical performance (Rules) 15|
+|Prescribed Actions|14|Pose accuracy (Rules) 60 · Phase order (Rules) 20 · Similarity (Model) 10 · Visual semantics (VLM) 10|
 
-LLM assessment supplies visual scores. Numerical rules supply tracking, physical, objective, pose and phase scores. STGCN++ supplies an auxiliary feature-similarity score.
+VLM: visual semantics judged through the GPT API. Rules: local formulas for tracking, physical performance, task metrics, pose accuracy and phase order. Model: STGCN++ feature similarity.
 
 Task scores are the mean and sample standard deviation across five fixed initial conditions. Full-set means require all 38 tasks. Shared-subset means use the same scorable tasks for both planners and report coverage.
 

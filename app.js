@@ -7,7 +7,12 @@ const fmt = value => Number.isFinite(value) ? value.toFixed(2) : 'N/A';
 const state = {data:null, category:'all', task:null, scenario:0, videos:[], playing:false, raf:null, closing:false, opener:null, playGeneration:0};
 const categoryNames = {E:'Emotional Expression',S:'Social Interaction',M:'Motor Skills',R:'Prescribed Actions'};
 const categoryDescriptions = {E:'Express emotion through whole-body motion.',S:'Gestures for interaction with people.',M:'Locomotion, jumping, turning and scene interaction.',R:'Traffic signals, aircraft deck signals and fixed game motions.'};
-const rubrics = {E:['LLM · semantics 60','Rule · MPJPE 25','Rule · physical 15'],S:['LLM · semantics 40','Rule · MPJPE 45','Rule · physical 15'],M:['Rule · objectives 85','Rule · physical 15'],R:['Rule · pose 60','Rule · timing 20','STGCN++ · similarity 10','LLM · visual 10']};
+const rubrics = {
+  E:['VLM · Visual semantics 60','Rules · Tracking (MPJPE) 25','Rules · Physical performance 15'],
+  S:['VLM · Visual semantics 40','Rules · Tracking (MPJPE) 45','Rules · Physical performance 15'],
+  M:['Rules · Task metrics 85','Rules · Physical performance 15'],
+  R:['Rules · Pose accuracy 60','Rules · Phase order 20','Model · Similarity 10','VLM · Visual semantics 10']
+};
 const scenarioShortLabels = ['Nominal','Alternating joints ±0.015 rad','Reversed joint offsets','Root roll +2°','Root pitch +2°'];
 const familySize = {E:6,S:8,M:10,R:14};
 const dialog = $('#task-dialog');
@@ -22,7 +27,7 @@ function renderCards(){
   const tasks=state.data.tasks.filter(t=>state.category==='all'||t.category===state.category);
   $('#task-sections').innerHTML=Object.keys(categoryNames).map((cat,index)=>{
     const entries=tasks.filter(t=>t.category===cat);if(!entries.length)return '';
-    return `<section class="category-section" id="family-${cat}" style="--cat:var(--${cat})" aria-labelledby="category-${cat}"><div class="category-heading"><div class="category-title"><span class="category-number">0${index+1}</span><div><h3 id="category-${cat}">${categoryNames[cat]}</h3><p>${categoryDescriptions[cat]}</p></div></div></div><div class="rubric">${rubrics[cat].map(x=>`<span>${x}</span>`).join('')}</div><div class="task-grid">${entries.map(t=>`<article class="task-card"><button class="task-open" data-task="${t.id}" aria-label="Compare ${esc(t.id+' '+t.name_en)}"><div class="task-images">${thumbnail(t,'gpt')}${thumbnail(t,'claude')}<span class="play-circle" aria-hidden="true">▶</span></div><div class="card-body"><div class="card-meta"><span class="task-id">${t.id}</span>${t.subgroup?`<span>${esc(t.subgroup)}</span>`:''}<span class="duration">${t.duration_s} s</span></div><h4>${esc(t.name_en)}</h4><p class="card-zh" lang="zh">${esc(t.name_zh)}</p><div class="card-footer"><span class="${t.claude.reference_available?'available':'failed'}">${t.claude.reference_available?'● Both planners scored':'○ Claude generation failed'}</span><span class="card-arrow" aria-hidden="true">↗</span></div></div></button></article>`).join('')}</div></section>`;
+    return `<section class="category-section" id="family-${cat}" style="--cat:var(--${cat})" aria-labelledby="category-${cat}"><div class="category-heading"><div class="category-title"><span class="category-number">0${index+1}</span><div><h3 id="category-${cat}">${categoryNames[cat]}</h3><p>${categoryDescriptions[cat]}</p></div></div></div><div class="rubric">${rubrics[cat].map(x=>`<span>${x}</span>`).join('')}</div><div class="task-grid">${entries.map(t=>`<article class="task-card"><button class="task-open" data-task="${t.id}" aria-label="Compare ${esc(t.id+' '+t.name_en)}"><div class="task-images">${thumbnail(t,'gpt')}${thumbnail(t,'claude')}<span class="play-circle" aria-hidden="true">▶</span></div><div class="card-body"><div class="card-meta"><span class="task-id">${t.id}</span>${t.subgroup?`<span>${esc(t.subgroup)}</span>`:''}<span class="duration">${t.duration_s} s</span></div><h4>${esc(t.name_en)}</h4><div class="card-footer"><span class="${t.claude.reference_available?'available':'failed'}">${t.claude.reference_available?'● Both planners scored':'○ Claude generation failed'}</span><span class="card-arrow" aria-hidden="true">↗</span></div></div></button></article>`).join('')}</div></section>`;
   }).join('');
   $$('.task-open').forEach(button=>button.addEventListener('click',()=>openTask(button.dataset.task,0,button)));
 }
@@ -84,8 +89,8 @@ function setTaskHash(){history.replaceState(null,'',`#task=${state.task.id}&cond
 function openTask(id,scenario=0,opener=null,fromHash=false){
   const task=state.data.tasks.find(t=>t.id===id);if(!task)return;
   state.opener=opener||state.opener;state.task=task;const requestedScenario=Number(scenario);state.scenario=Number.isInteger(requestedScenario)&&requestedScenario>=0&&requestedScenario<=4?requestedScenario:0;
-  $('#dialog-title').textContent=task.name_en;$('#dialog-zh').textContent=task.name_zh;$('#dialog-eyebrow').textContent=`${task.id} / ${categoryNames[task.category]} / ${task.duration_s} SECONDS`;
-  $('#dialog-prompt').textContent=task.prompt_en||task.prompt_zh;$('#scenario').value=state.scenario;$('#copy-link').textContent='Copy task link ↗';renderPlayers();
+  $('#dialog-title').textContent=task.name_en;$('#dialog-eyebrow').textContent=`${task.id} / ${categoryNames[task.category]} / ${task.duration_s} SECONDS`;
+  $('#dialog-prompt').textContent=task.prompt_en;$('#scenario').value=state.scenario;$('#copy-link').textContent='Copy task link ↗';renderPlayers();
   if(!dialog.open)dialog.showModal();document.body.classList.add('modal-open');if(!fromHash)setTaskHash();
 }
 function closeTask(){if(!dialog.open)return;dialog.close();}
