@@ -4,7 +4,7 @@ const $ = (selector, scope = document) => scope.querySelector(selector);
 const $$ = (selector, scope = document) => Array.from(scope.querySelectorAll(selector));
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt = value => Number.isFinite(value) ? value.toFixed(2) : 'N/A';
-const state = {data:null, category:'all', search:'', status:'all', task:null, scenario:0, videos:[], playing:false, raf:null, closing:false, opener:null, playGeneration:0};
+const state = {data:null, category:'all', task:null, scenario:0, videos:[], playing:false, raf:null, closing:false, opener:null, playGeneration:0};
 const categoryNames = {E:'Emotional Expression',S:'Social Interaction',M:'Motor Skills',R:'Prescribed Actions'};
 const categoryDescriptions = {E:'Express emotion through whole-body motion.',S:'Gestures for interaction with people.',M:'Locomotion, jumping, turning and scene interaction.',R:'Traffic signals, aircraft deck signals and fixed game motions.'};
 const rubrics = {E:['LLM · semantics 60','Rule · MPJPE 25','Rule · physical 15'],S:['LLM · semantics 40','Rule · MPJPE 45','Rule · physical 15'],M:['Rule · objectives 85','Rule · physical 15'],R:['Rule · pose 60','Rule · timing 20','STGCN++ · similarity 10','LLM · visual 10']};
@@ -19,10 +19,7 @@ function thumbnail(task, planner){
   return `<div class="thumb"><img src="${esc(entry.poster)}" alt="${esc(label+' execution of '+task.name_en)}" loading="lazy" decoding="async"><span class="thumb-label ${planner==='claude'?'claude-label':''}">${label}</span></div>`;
 }
 function renderCards(){
-  const query=state.search.toLocaleLowerCase().trim();
-  const tasks=state.data.tasks.filter(t=>(state.category==='all'||t.category===state.category)&&(!query||[t.id,t.name_en,t.name_zh,t.prompt_en,t.prompt_zh,t.subgroup].join(' ').toLocaleLowerCase().includes(query))&&(state.status==='all'||(state.status==='paired'?isScored(t.claude):!t.claude.reference_available)));
-  $('#visible-count').textContent=`${tasks.length} / 38 tasks`;
-  $('#no-results').hidden=tasks.length>0;
+  const tasks=state.data.tasks.filter(t=>state.category==='all'||t.category===state.category);
   $('#task-sections').innerHTML=Object.keys(categoryNames).map((cat,index)=>{
     const entries=tasks.filter(t=>t.category===cat);if(!entries.length)return '';
     const complete=state.data.tasks.filter(t=>t.category===cat&&isScored(t.claude)).length;
@@ -103,9 +100,7 @@ $('#playback-rate').addEventListener('change',()=>state.videos.forEach(v=>v.play
 $('#timeline').addEventListener('input',()=>{const t=Number($('#timeline').value);state.videos.forEach(v=>{if(v.readyState>=1)v.currentTime=Math.min(t,v.duration||t);});updateClock();});
 $('#copy-link').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);$('#copy-link').textContent='Link copied ✓';}catch{$('#copy-link').textContent='Copy the URL from the address bar';}});
 $$('[data-category]').forEach(button=>button.addEventListener('click',()=>{state.category=button.dataset.category;$$('[data-category]').forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-pressed',String(b===button));});renderCards();}));
-$('#search').addEventListener('input',()=>{state.search=$('#search').value;renderCards();});
-$('#status-filter').addEventListener('change',()=>{state.status=$('#status-filter').value;renderCards();});
 function readHash(){if(!state.data||!location.hash.startsWith('#task='))return;const params=new URLSearchParams(location.hash.slice(1));openTask(params.get('task'),params.get('condition'),null,true);}
 window.addEventListener('hashchange',readHash);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pauseAll();});
-fetch('data/benchmark.json').then(response=>{if(!response.ok)throw new Error('Data request failed');return response.json();}).then(data=>{state.data=data;$('#scenario').innerHTML=data.scenarios.map(s=>`<option value="${s.id}">${s.id} · ${esc(scenarioShortLabels[s.id])}</option>`).join('');renderCards();renderResults();readHash();}).catch(error=>{$('#task-sections').textContent='The task data could not be loaded. Please refresh the page or use the downloadable score table.';$('#visible-count').textContent='Data unavailable';console.error(error);});
+fetch('data/benchmark.json').then(response=>{if(!response.ok)throw new Error('Data request failed');return response.json();}).then(data=>{state.data=data;$('#scenario').innerHTML=data.scenarios.map(s=>`<option value="${s.id}">${s.id} · ${esc(scenarioShortLabels[s.id])}</option>`).join('');renderCards();renderResults();readHash();}).catch(error=>{$('#task-sections').textContent='The task data could not be loaded. Please refresh the page or use the downloadable score table.';console.error(error);});

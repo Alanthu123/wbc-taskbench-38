@@ -35,15 +35,13 @@
         <div class="visual-footer"><span>Recorded simulation states</span><span>Four task families ↗</span></div>
       </div>
     </section>
-    <div class="stats wrap" aria-label="Benchmark scale"><div><strong>38</strong><span>language tasks</span></div><div><strong>4</strong><span>WBC models</span></div><div><strong>5</strong><span>matched initial conditions</span></div><div><strong>2</strong><span>language planners</span></div></div>
+    <div class="stats wrap" aria-label="Benchmark scale"><div><strong>38</strong><span>language tasks</span></div><div><strong>4</strong><span>WBC models</span></div><div><strong>5</strong><span>initial conditions per task</span></div><div><strong>2</strong><span>language planners</span></div></div>
     <section id="explore" class="atlas wrap" aria-labelledby="atlas-title">
       <div class="section-heading"><div><p class="eyebrow">BENCHMARK VIDEOS</p><h2 id="atlas-title">Same task. Different executions.</h2></div><p>Open a task to compare both planners.<br>Every video shows all four controllers in two views.</p></div>
       <div class="explore-controls">
         <div class="category-tabs" role="group" aria-label="Task categories"><button class="active" data-category="all" aria-pressed="true">All <small>38</small></button><button data-category="E" aria-pressed="false">Emotion <small>6</small></button><button data-category="S" aria-pressed="false">Social <small>8</small></button><button data-category="M" aria-pressed="false">Motor <small>10</small></button><button data-category="R" aria-pressed="false">Prescribed <small>14</small></button></div>
-        <div class="filter-row"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search tasks · 搜索任务" aria-label="Search tasks"></label><label class="filter-label">Show <select id="status-filter"><option value="all">All tasks</option><option value="paired">Both planners scored</option><option value="failed">Claude generation failed</option></select></label><span id="visible-count" role="status" aria-live="polite">Loading tasks…</span></div>
       </div>
       <div id="task-sections"><div class="loading">Loading benchmark videos…</div></div>
-      <p id="no-results" hidden>No matching tasks. Try another name or filter.</p>
     </section>
     <section id="results" class="results-section" aria-labelledby="results-title"><div class="wrap">
       <div class="section-heading"><div><p class="eyebrow">A COMMON COMPARISON SET</p><h2 id="results-title">Read the scores with the coverage.</h2></div><a class="text-link" href="data/scores.csv" download>Download task scores ↓</a></div>

@@ -5,7 +5,7 @@ A static video showcase for language-to-motion evaluation on Unitree G1.
 - 38 tasks in emotional expression, social interaction, motor skills and prescribed actions.
 - GPT and Claude motion planning with four whole-body controllers.
 - Five fixed initial conditions per executable task.
-- Paired playback, task search, category filters, scores and protocol notes.
+- Paired playback, category filters, scores and protocol notes.
 
 ## Reading the results
 
