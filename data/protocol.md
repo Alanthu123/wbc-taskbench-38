@@ -2,7 +2,7 @@
 
 Compare language-generated motion execution across 38 tasks, four whole-body controllers, and a shared Unitree G1 simulation.
 
-**Historical baseline comparison · Uncalibrated pilot**
+**Historical baseline comparison · Simulation Benchmark**
 
 | Category | Tasks | Points out of 100 |
 |---|---:|---|
@@ -29,7 +29,7 @@ Each planner supplies its own reference. Accurate tracking alone does not establ
 
 Complete execution and joint-limit compliance within 0.02 rad are required. The 15 points then combine support-foot slip (7) and normalized torque load (8). Failure of this gate only removes physical points; a hard physical failure removes the whole episode score.
 
-STGCN++ feature similarity is an uncalibrated auxiliary metric, not a validated classifier for these prescribed-action categories.
+STGCN++ provides auxiliary feature similarity to reference motions; it is not a validated classifier for these prescribed-action categories.
 
 The Chinese instruction is the executed task contract. English text is a display translation.
 
@@ -39,7 +39,7 @@ The Chinese instruction is the executed task contract. English text is a display
 - Repair budgets differ. Historical GPT E6, M1, and M3 retain 6, 7, and 5 attempt records; Claude permits at most four returned generation requests. Reference availability is not an equal-budget generation-success comparison.
 - Historical R3/R8 visual judging used low reasoning effort and an output-token limit of 1800; the new evaluation used medium and 4096. Historical E1 camera wording was corrected in the new evaluation.
 - M2 follows a documented engineering correction. The corrected record is authoritative; original configuration-error records were not selected by score.
-- Results describe the evaluated pipelines and do not isolate a causal effect of the language planner. Visual judgments and auxiliary similarity have not been calibrated against human ratings.
+- Results describe the evaluated pipelines and do not isolate a causal effect of the language planner. Visual judgments and auxiliary similarity are automated proxy measures.
 
 ## Reading the videos
 

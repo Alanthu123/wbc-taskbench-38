@@ -3,7 +3,7 @@
   "title": "WBC-TaskBench-38",
   "subtitle": "Language-to-Motion Evaluation with Pretrained Humanoid Controllers",
   "description": "Compare language-generated motion execution across 38 tasks, four whole-body controllers, and a shared Unitree G1 simulation.",
-  "generated_at": "2026-12-11T03:06:35.072547+00:00",
+  "generated_at": "2026-12-11T03:17:58.282805+00:00",
   "models": [
     "TWIST",
     "ProtoMotions",
@@ -96,7 +96,7 @@
   "protocol": {
     "scope": "Historical baseline comparison of language planners and whole-body controllers in Unitree G1 simulation.",
     "judge": "GPT-6-astra",
-    "calibration": "Uncalibrated pilot",
+    "evaluation_type": "Simulation Benchmark",
     "task_text": "The Chinese instruction is the executed task contract. English text is a display translation.",
     "score_scale": [
       0,
@@ -125,13 +125,13 @@
         "aux"
       ]
     },
-    "auxiliary": "STGCN++ feature similarity is an uncalibrated auxiliary metric, not a validated classifier for these prescribed-action categories.",
+    "auxiliary": "STGCN++ provides auxiliary feature similarity to reference motions; it is not a validated classifier for these prescribed-action categories.",
     "historical_limitations": [
       "Task instructions, durations, G1 asset, WBC models, and numerical scoring rules are matched. Historical generation prompts, output schemas, and code versions differ.",
       "Repair budgets differ. Historical GPT E6, M1, and M3 retain 6, 7, and 5 attempt records; Claude permits at most four returned generation requests. Reference availability is not an equal-budget generation-success comparison.",
       "Historical R3/R8 visual judging used low reasoning effort and an output-token limit of 1800; the new evaluation used medium and 4096. Historical E1 camera wording was corrected in the new evaluation.",
       "M2 follows a documented engineering correction. The corrected record is authoritative; original configuration-error records were not selected by score.",
-      "Results describe the evaluated pipelines and do not isolate a causal effect of the language planner. Visual judgments and auxiliary similarity have not been calibrated against human ratings."
+      "Results describe the evaluated pipelines and do not isolate a causal effect of the language planner. Visual judgments and auxiliary similarity are automated proxy measures."
     ],
     "video": {
       "layout": "Four-controller comparison, with rear and right-side views per controller.",

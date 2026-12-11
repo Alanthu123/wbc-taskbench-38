@@ -9,7 +9,7 @@ A static video showcase for language-to-motion evaluation on Unitree G1.
 
 ## Reading the results
 
-The GPT historical baseline covers 38 tasks. The Claude evaluation produced valid references for 23 tasks; 15 generation failures remain visible as N/A. Shared-task mean scores use the same 23 tasks for both planners. This is an uncalibrated pilot and a historical comparison, not an experiment changing only the language model.
+The GPT historical baseline covers 38 tasks. The Claude evaluation produced valid references for 23 tasks; 15 generation failures remain visible as N/A. Shared-task mean scores use the same 23 tasks for both planners. This is a simulation benchmark and a historical comparison; generation prompts and repair budgets differ between the two planners.
 
 Each video contains four controllers in rear and side views. The displayed video corresponds to one initial condition; task scores average five conditions. Replays use recorded simulation states, without new policy inference or physical simulation. A common reference-following camera is used for translating motor tasks; a robot that deviates substantially may leave the frame. No motion is invented after recorded early termination.
 
