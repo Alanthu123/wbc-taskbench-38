@@ -1,6 +1,6 @@
 # Evaluation protocol
 
-Compare language-generated motion execution across 38 tasks, four frozen whole-body controllers, and a shared Unitree G1 simulation.
+Compare language-generated motion execution across 38 tasks, four whole-body controllers, and a shared Unitree G1 simulation.
 
 **Historical baseline comparison · Uncalibrated pilot**
 
@@ -11,7 +11,7 @@ Compare language-generated motion execution across 38 tasks, four frozen whole-b
 |Motor Skills|10|Task objectives 85 · Physical execution 15|
 |Prescribed Actions|14|Reference pose 60 · Temporal order 20 · STGCN++ similarity 10 · Visual assessment 10|
 
-LLM assessment supplies visual scores. Numerical rules supply tracking, physical, objective, pose and phase scores. Frozen STGCN++ supplies an auxiliary feature-similarity score.
+LLM assessment supplies visual scores. Numerical rules supply tracking, physical, objective, pose and phase scores. STGCN++ supplies an auxiliary feature-similarity score.
 
 Task scores are the mean and sample standard deviation across five fixed initial conditions. Full-set means require all 38 tasks. Shared-subset means use the same scorable tasks for both planners and report coverage.
 
@@ -29,13 +29,13 @@ Each planner supplies its own reference. Accurate tracking alone does not establ
 
 Complete execution and joint-limit compliance within 0.02 rad are required. The 15 points then combine support-foot slip (7) and normalized torque load (8). Failure of this gate only removes physical points; a hard physical failure removes the whole episode score.
 
-Frozen STGCN++ feature similarity is an uncalibrated auxiliary metric, not a validated classifier for these prescribed-action categories.
+STGCN++ feature similarity is an uncalibrated auxiliary metric, not a validated classifier for these prescribed-action categories.
 
 The Chinese instruction is the executed task contract. English text is a display translation.
 
 ## Historical comparison limits
 
-- Task instructions, durations, G1 asset, frozen controllers, and numerical scoring rules are matched. Historical generation prompts, output schemas, and code versions differ.
+- Task instructions, durations, G1 asset, WBC models, and numerical scoring rules are matched. Historical generation prompts, output schemas, and code versions differ.
 - Repair budgets differ. Historical GPT E6, M1, and M3 retain 6, 7, and 5 attempt records; Claude permits at most four returned generation requests. Reference availability is not an equal-budget generation-success comparison.
 - Historical R3/R8 visual judging used low reasoning effort and an output-token limit of 1800; the new evaluation used medium and 4096. Historical E1 camera wording was corrected in the new evaluation.
 - M2 follows a documented engineering correction. The corrected record is authoritative; original configuration-error records were not selected by score.
