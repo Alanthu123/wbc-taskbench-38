@@ -7,8 +7,8 @@
   <meta name="description" content="Explore 38 language-to-motion tasks on Unitree G1. Compare GPT and Claude motion planning with four pretrained humanoid whole-body controllers.">
   <title>WBC-TaskBench-38 · Benchmark Videos</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=20261211-planner-labels">
-  <script src="app.js?v=20261211-planner-labels" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261211-clean-dialog">
+  <script src="app.js?v=20261211-clean-dialog" defer></script>
 </head>
 <body>
   <a class="skip" href="#explore">Skip to task videos</a>
@@ -61,7 +61,7 @@
     <div id="players" class="players"></div><div class="timeline-row"><label for="timeline">Shared time</label><input id="timeline" type="range" min="0" max="6" value="0" step="0.02"><output id="time-label">0.00 / 6.00 s</output></div>
     <p class="video-note">All four WBCs · rear and side views · real-time replay from saved simulation states</p>
     <div class="dialog-scores"><h3>Execution scores <span>/ 100</span></h3><p>Task mean ± SD across five fixed initial conditions. The selected condition is shown separately.</p><div class="table-scroll"><table><thead><tr><th scope="col">Controller</th><th scope="col">GPT mean ± SD</th><th scope="col">Claude mean ± SD</th><th scope="col">GPT · selected</th><th scope="col">Claude · selected</th></tr></thead><tbody id="score-body"></tbody></table></div></div>
-    <p class="dialog-caveat">The planners use their own generated references; prompts, repair histories and some judging settings differ.</p></div>
+    </div>
   </dialog>
   <noscript><p class="wrap">Enable JavaScript to browse and compare task videos. The <a href="data/scores.csv">score data</a> and <a href="data/protocol.md">protocol</a> remain available.</p></noscript>
 </body>
